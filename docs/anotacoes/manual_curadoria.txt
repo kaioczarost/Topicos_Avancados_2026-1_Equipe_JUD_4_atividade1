@@ -1,0 +1,40 @@
+Manual Oficial de Curadoria Jurídica
+
+1. Objetivo
+Padronizar a anotação das questões jurídicas para garantir consistência, qualidade dos dados e
+uso eficiente em avaliação, benchmark, fine-tuning e RAG.
+
+2. Estrutura obrigatória
+Toda questão deve conter: dificuldade, especialidade e legislação.
+
+3. Dificuldade
+Níveis:
+- facil (1): lei seca
+- medio (2): interpretação simples
+- dificil (3): caso prático
+- muito_dificil (4): caso complexo com exceções
+
+4. Especialidade
+- disciplina: área macro
+- assunto: subárea
+- tema: tópico específico
+- tags: palavras-chave padronizadas
+
+5. Legislação
+Campos:
+- norma, lei, urn, url
+- artigos com: artigo, tipo, topico, relevancia
+
+6. Boas práticas
+- Manter consistência
+- Evitar subjetividade
+- Usar termos padronizados
+
+7. Usos
+- Avaliação de modelos
+- Benchmark
+- Fine-tuning
+- RAG
+
+8. Critério de qualidade
+A curadoria deve ser completa, consistente e justificável.
